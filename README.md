@@ -40,9 +40,4 @@ Generic programming for type flexibility.
 Focus on efficiency and optimized memory usage.  
 Modular and maintainable code design.
 
-## Usage
 
-Include Header :
-
-```cpp
-#include "DynamicArray.h"
